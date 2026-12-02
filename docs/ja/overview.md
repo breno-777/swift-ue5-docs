@@ -59,4 +59,4 @@ UnrealEditor-Cmd.exe "F:\Projects\UE\5.5\Swift\SwiftDev\SwiftDev.uproject" `
 
 ## リポジトリ
 
-ソースコード、Issue、リリース: [github.com/breno-777/swift-ue5](https://github.com/breno-777/swift-ue5)。
+ドキュメント、Issue、リリース: [github.com/breno-777/swift-ue5-docs](https://github.com/breno-777/swift-ue5-docs)。

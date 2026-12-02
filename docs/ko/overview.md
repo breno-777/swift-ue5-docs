@@ -59,4 +59,4 @@ UnrealEditor-Cmd.exe "F:\Projects\UE\5.5\Swift\SwiftDev\SwiftDev.uproject" `
 
 ## 저장소
 
-소스 코드, 이슈, 릴리스: [github.com/breno-777/swift-ue5](https://github.com/breno-777/swift-ue5).
+문서, 이슈, 릴리스: [github.com/breno-777/swift-ue5-docs](https://github.com/breno-777/swift-ue5-docs).
