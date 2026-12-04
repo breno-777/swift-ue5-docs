@@ -1,4 +1,4 @@
-Swift é uma família de plugins exclusivos do editor para o **Unreal Engine 5.5**, com o SwiftClean também validado no **5.7** e no **5.8**. Cada plugin resolve um único problema reutilizável dentro do projeto compartilhado `SwiftDev`. Os plugins ficam em `SwiftDev/Plugins/Swift<Name>` e compartilham o hub **Swift Suite**.
+Swift é uma família de plugins exclusivos do editor para o **Unreal Engine 5.5-5.8**, com o SwiftClean também validado no **5.7** e no **5.8**. Cada plugin resolve um único problema reutilizável dentro do projeto compartilhado `SwiftDev`. Os plugins ficam em `SwiftDev/Plugins/Swift<Name>` e compartilham o hub **Swift Suite**.
 
 ## Plugins
 
@@ -8,6 +8,7 @@ Swift é uma família de plugins exclusivos do editor para o **Unreal Engine 5.5
 | [Swift Pack](/docs/swift/swiftpack) | Otimizador de assets e de cook | Disponível |
 | [Swift Perf](/docs/swift/swiftperf) | Profiler de cena para Lumen/VSM, Nanite, materiais, Tick ocioso e colisão | Disponível |
 | [Swift Merge](/docs/swift/swiftmerge) | Baker não-destrutivo de meshes e materiais, calibração BC5/ORM, Scene Router HISM/Nanite e montador modular skeletal em runtime (`Runtime + Editor`) | Disponível |
+| [Swift Scheme](/docs/swift/swiftscheme) | Schemes de nós reutilizáveis com preview vetorial, insert/replace e drag-and-drop | Disponível |
 | Swift Data | Editor de DataAsset e tabelas em massa | Planejado |
 | Swift Lock | Overlay de controle de versão no viewport | Planejado |
 
@@ -21,12 +22,13 @@ O hub abre em **Window > Swift Clean**, **Window > Swift Pack**, **Window > Swif
 4. **Swift Merge** — Baker Não-Destrutivo de Meshes e Materiais.
 5. **Swift Data** — Editor de DataAsset e Tabelas em Massa.
 6. **Swift Lock** — Overlay de Controle de Versão no Viewport.
+7. **Swift Scheme** - Biblioteca de Schemes de Nós.
 
 Plugins instalados podem ser selecionados. Plugins ausentes continuam visíveis, esmaecidos, com um ícone de cadeado e um tooltip. O hub é atualizado quando um recurso é registrado ou cancelado.
 
 ## Requisitos
 
-- Unreal Engine 5.5 (SwiftClean: 5.5, 5.7 e 5.8)
+- Unreal Engine 5.5-5.8 (SwiftClean: 5.5, 5.7 e 5.8; Swift Scheme: 5.6, 5.7 e 5.8)
 - Editor do Windows
 - Visual Studio 2022 com a toolchain C++ da UE
 - O controle de versão é opcional; SVN, Perforce e Git são usados pela API de provedores do engine

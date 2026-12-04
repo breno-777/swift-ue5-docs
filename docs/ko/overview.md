@@ -8,6 +8,7 @@ Swift는 **Unreal Engine 5.5**용 에디터 전용 플러그인 제품군이며,
 | [Swift Pack](/docs/swift/swiftpack) | 에셋 및 쿡 최적화 도구 | 사용 가능 |
 | [Swift Perf](/docs/swift/swiftperf) | Lumen/VSM, Nanite, 머티리얼, 유휴 Tick 및 콜리전용 실시간 씬 프로파일러 | 사용 가능 |
 | [Swift Merge](/docs/swift/swiftmerge) | 비파괴 메시·머티리얼 베이크, BC5/ORM 캘리브레이션, HISM/Nanite 라우터 및 런타임 모듈형 스켈레탈 어셈블러 (`Runtime + Editor`) | 사용 가능 |
+| [Swift Scheme](/docs/swift/swiftscheme) | 벡터 미리보기, 삽입/교체, 드래그 앤 드롭을 지원하는 재사용 가능한 노드 scheme | 사용 가능 |
 | Swift Data | 대량 DataAsset 및 테이블 편집기 | 예정 |
 | Swift Lock | 뷰포트 소스 컨트롤 오버레이 | 예정 |
 
@@ -21,12 +22,13 @@ Swift는 **Unreal Engine 5.5**용 에디터 전용 플러그인 제품군이며,
 4. **Swift Merge** — 비파괴 메시 및 머티리얼 베이커.
 5. **Swift Data** — 대량 DataAsset 및 테이블 편집기.
 6. **Swift Lock** — 뷰포트 소스 컨트롤 오버레이.
+7. **Swift Scheme** - 노드 scheme 라이브러리.
 
 설치된 플러그인은 선택할 수 있습니다. 설치되지 않은 플러그인은 자물쇠 아이콘과 툴팁과 함께 회색으로 표시된 채 남아 있습니다. 기능이 등록되거나 해제되면 허브가 새로 고쳐집니다.
 
 ## 요구 사항
 
-- Unreal Engine 5.5 (SwiftClean: 5.5, 5.7, 5.8)
+- Unreal Engine 5.5-5.8 (SwiftClean: 5.5, 5.7, 5.8; Swift Scheme: 5.6, 5.7, 5.8)
 - Windows 에디터
 - UE C++ 툴체인이 설치된 Visual Studio 2022
 - 소스 컨트롤은 선택 사항이며, SVN, Perforce, Git은 엔진 프로바이더 API를 통해 사용됩니다

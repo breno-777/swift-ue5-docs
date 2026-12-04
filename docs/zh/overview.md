@@ -1,4 +1,4 @@
-Swift 是一系列专为 **Unreal Engine 5.5** 打造的仅限编辑器的插件，其中 SwiftClean 还通过了 **5.7** 和 **5.8** 的验证。每个插件都解决共享 `SwiftDev` 项目中的某一个可复用问题。插件位于 `SwiftDev/Plugins/Swift<Name>` 下，并共用 **Swift Suite** 中心面板。
+Swift 是一系列专为 **Unreal Engine 5.5-5.8** 打造的仅限编辑器的插件，其中 SwiftClean 还通过了 **5.7** 和 **5.8** 的验证。每个插件都解决共享 `SwiftDev` 项目中的某一个可复用问题。插件位于 `SwiftDev/Plugins/Swift<Name>` 下，并共用 **Swift Suite** 中心面板。
 
 ## 插件
 
@@ -8,6 +8,7 @@ Swift 是一系列专为 **Unreal Engine 5.5** 打造的仅限编辑器的插件
 | [Swift Pack](/docs/swift/swiftpack) | 资产与 Cook 优化器 | 可用 |
 | [Swift Perf](/docs/swift/swiftperf) | 实时场景分析器：Lumen/VSM、Nanite、材质、空闲 Tick 与碰撞 | 可用 |
 | [Swift Merge](/docs/swift/swiftmerge) | 非破坏性网格与材质烘焙、BC5/ORM 校准、HISM/Nanite 路由与运行时模块化骨骼组装（`Runtime + Editor`） | 可用 |
+| [Swift Scheme](/docs/swift/swiftscheme) | 可复用节点方案，带矢量预览、插入/替换和拖放 | 可用 |
 | Swift Data | 批量 DataAsset 与表格编辑器 | 计划中 |
 | Swift Lock | 视口源码管理叠加层 | 计划中 |
 
@@ -21,12 +22,13 @@ Swift 是一系列专为 **Unreal Engine 5.5** 打造的仅限编辑器的插件
 4. **Swift Merge** — 非破坏性网格与材质烘焙器。
 5. **Swift Data** — 批量 DataAsset 与表格编辑器。
 6. **Swift Lock** — 视口源码管理叠加层。
+7. **Swift Scheme** - 节点方案库。
 
 已安装的插件可以选中。未安装的插件仍然可见，但呈灰色并带有一个锁图标和提示信息。当有功能被注册或注销时，中心面板会刷新。
 
 ## 环境要求
 
-- Unreal Engine 5.5（SwiftClean：5.5、5.7 和 5.8）
+- Unreal Engine 5.5-5.8（SwiftClean：5.5、5.7、5.8；Swift Scheme：5.6、5.7、5.8）
 - Windows 编辑器
 - 带有 UE C++ 工具链的 Visual Studio 2022
 - 源码管理为可选项；SVN、Perforce 和 Git 均通过引擎的提供方 API 使用

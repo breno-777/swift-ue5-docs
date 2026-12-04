@@ -1,4 +1,4 @@
-Swift is a family of editor-only plugins for **Unreal Engine 5.5**, with SwiftClean also validated on **5.7** and **5.8**. Each plugin solves a single, reusable problem inside the shared `SwiftDev` project. Plugins live under `SwiftDev/Plugins/Swift<Name>` and share the **Swift Suite** hub.
+Swift is a family of editor-only plugins for **Unreal Engine 5.5-5.8**, with SwiftClean also validated on **5.7** and **5.8**. Each plugin solves a single, reusable problem inside the shared `SwiftDev` project. Plugins live under `SwiftDev/Plugins/Swift<Name>` and share the **Swift Suite** hub.
 
 ## Plugins
 
@@ -8,6 +8,7 @@ Swift is a family of editor-only plugins for **Unreal Engine 5.5**, with SwiftCl
 | [Swift Pack](/docs/swift/swiftpack) | Asset and cook optimizer | Available |
 | [Swift Perf](/docs/swift/swiftperf) | Live scene profiler for Lumen/VSM, Nanite, materials, idle Tick and collision | Available |
 | [Swift Merge](/docs/swift/swiftmerge) | Non-destructive mesh & material baker, BC5/ORM calibration, HISM/Nanite router and runtime modular skeletal assembler (`Runtime + Editor`) | Available |
+| [Swift Scheme](/docs/swift/swiftscheme) | Reusable node schemes with vector preview, insert/replace and drag-and-drop | Available |
 | Swift Data | Bulk DataAsset and table editor | Planned |
 | Swift Lock | Viewport source control overlay | Planned |
 
@@ -21,12 +22,13 @@ The hub opens from **Window > Swift Clean**, **Window > Swift Pack**, **Window >
 4. **Swift Merge** — Non-Destructive Mesh & Material Baker.
 5. **Swift Data** — Bulk DataAsset & Table Editor.
 6. **Swift Lock** — Viewport Source Control Overlay.
+7. **Swift Scheme** - Node Scheme Library.
 
 Installed plugins are selectable. Missing plugins stay visible, greyed out, with a lock icon and a tooltip. The hub refreshes when a feature is registered or unregistered.
 
 ## Requirements
 
-- Unreal Engine 5.5 (SwiftClean: 5.5, 5.7 and 5.8)
+- Unreal Engine 5.5-5.8 (SwiftClean: 5.5, 5.7 and 5.8; Swift Scheme: 5.6, 5.7 and 5.8)
 - Windows editor
 - Visual Studio 2022 with the UE C++ toolchain
 - Source control is optional; SVN, Perforce and Git are used through the engine provider API

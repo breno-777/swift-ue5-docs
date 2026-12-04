@@ -12,6 +12,7 @@ Online documentation: **[amarante.dev/docs/swift](https://www.amarante.dev/docs/
 | **Swift Pack** | Non-destructive asset and cook-size optimizer for textures, ORM channel packing, streaming flags, mesh LODs, audio profiles, and ACL animations | [English](docs/swiftpack.md) · [PT](docs/pt/swiftpack.md) · [ZH](docs/zh/swiftpack.md) · [JA](docs/ja/swiftpack.md) · [KO](docs/ko/swiftpack.md) · [RU](docs/ru/swiftpack.md) |
 | **Swift Perf** | Live scene profiler for Lumen/VSM lighting, Nanite geometry, materials, idle Tick, and collision with safe viewport focus and undoable fixes | [English](docs/swiftperf.md) · [PT](docs/pt/swiftperf.md) · [ZH](docs/zh/swiftperf.md) · [JA](docs/ja/swiftperf.md) · [KO](docs/ko/swiftperf.md) · [RU](docs/ru/swiftperf.md) |
 | **Swift Merge** | Non-destructive mesh & material baker, BC5/ORM calibration, HISM/Nanite scene router with 1-click Unmerge, CI commandlet, and runtime modular skeletal assembler (`Runtime + Editor`) | [English](docs/swiftmerge.md) · [PT](docs/pt/swiftmerge.md) · [ZH](docs/zh/swiftmerge.md) · [JA](docs/ja/swiftmerge.md) · [KO](docs/ko/swiftmerge.md) · [RU](docs/ru/swiftmerge.md) |
+| **Swift Scheme** | Reusable node schemes with vector preview, insert/replace, action-menu entries, a searchable drag palette, and a personal/team `.swiftscheme` library | [English](docs/swiftscheme.md) . [PT](docs/pt/swiftscheme.md) . [ZH](docs/zh/swiftscheme.md) . [JA](docs/ja/swiftscheme.md) . [KO](docs/ko/swiftscheme.md) . [RU](docs/ru/swiftscheme.md) |
 
 ## Support & Issues
 

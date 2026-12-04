@@ -1,4 +1,4 @@
-Swift は **Unreal Engine 5.5** 向けのエディタ専用プラグイン群です。SwiftClean はさらに **5.7** と **5.8** でも検証済みです。各プラグインは、共有プロジェクト `SwiftDev` の中にある単一の再利用可能な課題を解決します。プラグインは `SwiftDev/Plugins/Swift<Name>` に置かれ、**Swift Suite** ハブを共有します。
+Swift は **Unreal Engine 5.5-5.8** 向けのエディタ専用プラグイン群です。SwiftClean はさらに **5.7** と **5.8** でも検証済みです。各プラグインは、共有プロジェクト `SwiftDev` の中にある単一の再利用可能な課題を解決します。プラグインは `SwiftDev/Plugins/Swift<Name>` に置かれ、**Swift Suite** ハブを共有します。
 
 ## プラグイン
 
@@ -8,6 +8,7 @@ Swift は **Unreal Engine 5.5** 向けのエディタ専用プラグイン群で
 | [Swift Pack](/docs/swift/swiftpack) | アセットとクックの最適化 | 利用可能 |
 | [Swift Perf](/docs/swift/swiftperf) | Lumen/VSM、Nanite、マテリアル、アイドル Tick、コリジョンのリアルタイムシーンプロファイラー | 利用可能 |
 | [Swift Merge](/docs/swift/swiftmerge) | 非破壊メッシュ・マテリアルベイク、BC5/ORM 較正、HISM/Nanite ルーター、ランタイム用モジュラースケルタル統合（`Runtime + Editor`） | 利用可能 |
+| [Swift Scheme](/docs/swift/swiftscheme) | ベクタープレビュー、挿入/置換、ドラッグ＆ドロップ付きの再利用可能なノードスキーム | 利用可能 |
 | Swift Data | DataAsset とテーブルの一括編集 | 予定 |
 | Swift Lock | ビューポートのソース管理オーバーレイ | 予定 |
 
@@ -21,12 +22,13 @@ Swift は **Unreal Engine 5.5** 向けのエディタ専用プラグイン群で
 4. **Swift Merge** — 非破壊メッシュ＆マテリアルベイカー。
 5. **Swift Data** — DataAsset とテーブルの一括エディタ。
 6. **Swift Lock** — ビューポートのソース管理オーバーレイ。
+7. **Swift Scheme** - ノードスキームライブラリ。
 
 インストール済みのプラグインは選択できます。未インストールのプラグインも表示されたままで、ロックアイコンとツールチップ付きのグレー表示になります。機能が登録または登録解除されると、ハブが更新されます。
 
 ## 要件
 
-- Unreal Engine 5.5（SwiftClean: 5.5、5.7、5.8）
+- Unreal Engine 5.5-5.8（SwiftClean: 5.5、5.7、5.8、Swift Scheme: 5.6、5.7、5.8）
 - Windows エディタ
 - UE C++ ツールチェーンを含む Visual Studio 2022
 - ソース管理は任意。SVN、Perforce、Git はエンジンのプロバイダ API 経由で使用します
